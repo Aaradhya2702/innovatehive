@@ -1,0 +1,23 @@
+[
+  { "name": "Admin User", "email": "admin@innovatehive.com", "password": "Admin@123", "role": "admin", "department": "Management", "position": "System Admin" },
+  { "name": "Aryan Sharma", "email": "aryan@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Frontend Developer" },
+  { "name": "Priya Patel", "email": "priya@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Backend Developer" },
+  { "name": "Rohan Mehta", "email": "rohan@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Design", "position": "UI/UX Designer" },
+  { "name": "Sneha Gupta", "email": "sneha@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Marketing", "position": "Digital Marketing Intern" },
+  { "name": "Vikram Singh", "email": "vikram@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Full Stack Developer" },
+  { "name": "Ananya Verma", "email": "ananya@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "HR", "position": "HR Intern" },
+  { "name": "Karan Joshi", "email": "karan@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "DevOps Intern" },
+  { "name": "Meera Nair", "email": "meera@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Data Science", "position": "ML Engineer" },
+  { "name": "Raj Krishnan", "email": "raj@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Mobile Developer" },
+  { "name": "Pooja Reddy", "email": "pooja@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "QA", "position": "QA Engineer" },
+  { "name": "Amit Kumar", "email": "amit@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Backend Developer" },
+  { "name": "Divya Nanda", "email": "divya@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Design", "position": "Graphic Designer" },
+  { "name": "Siddharth Ray", "email": "siddharth@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Data Science", "position": "Data Analyst" },
+  { "name": "Kavya Subramaniam", "email": "kavya@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Marketing", "position": "Content Writer" },
+  { "name": "Nikhil Bajaj", "email": "nikhil@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Frontend Developer" },
+  { "name": "Ritika Malhotra", "email": "ritika@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "HR", "position": "Recruiter" },
+  { "name": "Ayush Tiwari", "email": "ayush@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Cloud Engineer" },
+  { "name": "Shweta Kapoor", "email": "shweta@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Finance", "position": "Finance Intern" },
+  { "name": "Manish Dubey", "email": "manish@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Engineering", "position": "Security Engineer" },
+  { "name": "Tanvi Agarwal", "email": "tanvi@innovatehive.com", "password": "Pass@123", "role": "intern", "department": "Data Science", "position": "AI Engineer" }
+]

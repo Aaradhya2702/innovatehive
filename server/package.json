@@ -1,0 +1,14 @@
+{
+  "name": "innovatehive-server",
+  "version": "1.0.0",
+  "description": "InnovateHive Employee Management System - Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
